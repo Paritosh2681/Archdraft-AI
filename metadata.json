@@ -1,0 +1,6 @@
+{
+  "name": "ArchDraft AI",
+  "description": "Geometric architectural suite with offline Project Knowledge Base (RAG) and Structure-Preserving Renderer (ControlNet).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
